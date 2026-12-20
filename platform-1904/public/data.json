@@ -1,0 +1,375 @@
+[
+  {
+    "id": "sch-careeronestop",
+    "title": "Scholarship Finder",
+    "organization": "CareerOneStop",
+    "category": "scholarship",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.careeronestop.org/Toolkit/Training/find-scholarships.aspx?curPage=1&studyLevelfilter=Bachelor~J~s%20Degree&studyplacefilter=US",
+    "tags": [
+      "Search Platform",
+      "Undergraduate"
+    ],
+    "description": "Searchable scholarship database, pre-filtered to bachelor's-degree students in the US."
+  },
+  {
+    "id": "sch-mos",
+    "title": "MOS Scholarships",
+    "organization": "MOS",
+    "category": "scholarship",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.mos.com/",
+    "tags": [
+      "Search Platform",
+      "Tracker"
+    ],
+    "description": "Scholarship search and matching with a built-in application tracker."
+  },
+  {
+    "id": "sch-scholarships360",
+    "title": "Scholarships360",
+    "organization": "Scholarships360",
+    "category": "scholarship",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://scholarships360.org/",
+    "tags": [
+      "Search Platform",
+      "Tracker",
+      "Freshman Friendly"
+    ],
+    "description": "Scholarship search and matching with a built-in application tracker."
+  },
+  {
+    "id": "sch-bold",
+    "title": "Bold.org Scholarships",
+    "organization": "Bold.org",
+    "category": "scholarship",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://bold.org/scholarships/",
+    "tags": [
+      "Search Platform",
+      "Tracker",
+      "Freshman Friendly"
+    ],
+    "description": "Scholarship search and matching with a built-in application tracker."
+  },
+  {
+    "id": "sch-scholarshipuniverse",
+    "title": "Scholarship Universe",
+    "organization": "Bethune-Cookman University",
+    "category": "scholarship",
+    "deadline": "Rolling",
+    "location": "Daytona Beach, FL",
+    "link": "https://cookman.scholarshipuniverse.com/",
+    "tags": [
+      "HBCU",
+      "B-CU",
+      "Search Platform",
+      "Freshman Friendly"
+    ],
+    "description": "B-CU's own scholarship portal, matched to Wildcat students.",
+    "featured": true
+  },
+  {
+    "id": "sch-fastweb",
+    "title": "Fastweb Scholarships",
+    "organization": "Fastweb",
+    "category": "scholarship",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.fastweb.com/",
+    "tags": [
+      "Search Platform",
+      "Tracker",
+      "Freshman Friendly"
+    ],
+    "description": "Scholarship search and matching with a built-in application tracker."
+  },
+  {
+    "id": "nox-homefromcollege",
+    "title": "Campus Ambassador Roles",
+    "organization": "Home from College",
+    "category": "no_experience",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://homefromcollege.com/",
+    "tags": [
+      "Campus Ambassador",
+      "Freshman Friendly"
+    ],
+    "description": "Listed under Campus Ambassador Roles."
+  },
+  {
+    "id": "nox-interndock",
+    "title": "Campus Ambassador Programs Open Now",
+    "organization": "Interndock",
+    "category": "no_experience",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.interndock.com/tracker/guides/campus-ambassador-programs-open-now",
+    "tags": [
+      "Campus Ambassador",
+      "Tracker",
+      "Freshman Friendly"
+    ],
+    "description": "A tracker of campus ambassador programs that are currently open."
+  },
+  {
+    "id": "nox-extern",
+    "title": "Virtual Externships",
+    "organization": "Extern",
+    "category": "no_experience",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.extern.com/home",
+    "tags": [
+      "Externship",
+      "Freshman Friendly"
+    ],
+    "description": "Short virtual externships that need no prior experience."
+  },
+  {
+    "id": "nox-parkerdewey",
+    "title": "Micro-Internships",
+    "organization": "Parker Dewey",
+    "category": "no_experience",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://app.parkerdewey.com/auth/sign-in",
+    "tags": [
+      "Micro-Internship",
+      "Freshman Friendly"
+    ],
+    "description": "Short, paid, project-based micro-internships. Create an account to browse.",
+    "compensation": "Paid"
+  },
+  {
+    "id": "nox-noexperiencejobs",
+    "title": "No Experience Jobs",
+    "organization": "NoExperienceJobs",
+    "category": "no_experience",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.noexperiencejobs.io/",
+    "tags": [
+      "Job Board",
+      "Freshman Friendly"
+    ],
+    "description": "A job board built around roles with no experience required."
+  },
+  {
+    "id": "car-trackr",
+    "title": "US Finance Tracker",
+    "organization": "The Trackr",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://the-trackr.com/",
+    "tags": [
+      "Finance",
+      "Tracker",
+      "Internships"
+    ],
+    "description": "US finance internship and full-time tracker. Non-finance and non-accounting majors: see the other trackers on this carriage.",
+    "featured": true
+  },
+  {
+    "id": "car-simplytk",
+    "title": "Live Internship Tracker (US)",
+    "organization": "SimplyTK",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://simplytk.com/internship-tracker?region=us",
+    "tags": [
+      "Tracker",
+      "Internships"
+    ],
+    "description": "Live tracker of US internship postings."
+  },
+  {
+    "id": "car-simplify",
+    "title": "Job Application Tracker",
+    "organization": "Simplify",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://simplify.jobs/job-application-tracker",
+    "tags": [
+      "Tracker",
+      "Applications"
+    ],
+    "description": "Track applications in one place."
+  },
+  {
+    "id": "car-teal",
+    "title": "Job Tracker",
+    "organization": "Teal",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.tealhq.com/",
+    "tags": [
+      "Tracker",
+      "Applications"
+    ],
+    "description": "Job application tracker and career toolkit."
+  },
+  {
+    "id": "car-huntr",
+    "title": "Application Tracker",
+    "organization": "Huntr",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://huntr.co/product/job-tracker",
+    "tags": [
+      "Tracker",
+      "Applications"
+    ],
+    "description": "Job application tracker."
+  },
+  {
+    "id": "car-seo",
+    "title": "SEO Career Program",
+    "organization": "SEO",
+    "category": "internship_fulltime",
+    "deadline": "See site",
+    "location": "Nationwide",
+    "link": "https://career.seo-usa.org/our-program/",
+    "tags": [
+      "Program",
+      "Internships",
+      "Mentorship"
+    ],
+    "description": "Career program with training and internship placement."
+  },
+  {
+    "id": "car-internhq",
+    "title": "Business Internships",
+    "organization": "InternHQ",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.internhq.com/industries/business/",
+    "tags": [
+      "Business",
+      "Internships"
+    ],
+    "description": "Business-industry internship listings."
+  },
+  {
+    "id": "car-internxl",
+    "title": "Student Internships",
+    "organization": "InternXL",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://internxl.org/students/",
+    "tags": [
+      "Internships"
+    ],
+    "description": "Internship portal for students."
+  },
+  {
+    "id": "car-newgrad",
+    "title": "New Grad Jobs",
+    "organization": "NewGrad Jobs",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.newgrad-jobs.com/",
+    "tags": [
+      "Full-Time",
+      "Tracker"
+    ],
+    "description": "Listings aimed at new graduates."
+  },
+  {
+    "id": "car-internlist",
+    "title": "Intern List",
+    "organization": "Intern List",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.intern-list.com/",
+    "tags": [
+      "Internships",
+      "Tracker"
+    ],
+    "description": "Internship listings."
+  },
+  {
+    "id": "car-wttj",
+    "title": "Get Started by Job Title",
+    "organization": "Welcome to the Jungle",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.welcometothejungle.com/en/get-started/job-title",
+    "tags": [
+      "Job Board",
+      "Full-Time"
+    ],
+    "description": "Browse roles starting from a job title."
+  },
+  {
+    "id": "car-jackandjill",
+    "title": "AI Job Matching",
+    "organization": "Jack & Jill",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.jackandjill.ai/",
+    "tags": [
+      "AI Tools",
+      "Full-Time"
+    ],
+    "description": "AI-assisted job matching."
+  },
+  {
+    "id": "car-perplexity",
+    "title": "AI Job Search",
+    "organization": "Perplexity",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.perplexity.ai/gen/computer-base/job-applications",
+    "tags": [
+      "AI Tools",
+      "Applications"
+    ],
+    "description": "AI assistant for searching and organizing job applications."
+  },
+  {
+    "id": "car-hunter",
+    "title": "Recruiter Email Finder",
+    "organization": "Hunter",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://hunter.io/chrome",
+    "tags": [
+      "Recruiter Outreach",
+      "Chrome Extension"
+    ],
+    "description": "Find recruiter emails from LinkedIn. Search keywords: University Recruiter, University Talent, Early Career."
+  },
+  {
+    "id": "car-apollo",
+    "title": "Recruiter Contact Search",
+    "organization": "Apollo",
+    "category": "internship_fulltime",
+    "deadline": "Rolling",
+    "location": "Remote",
+    "link": "https://www.apollo.io/",
+    "tags": [
+      "Recruiter Outreach"
+    ],
+    "description": "Find recruiter contacts. Search keywords: University Recruiter, University Talent, Early Career."
+  }
+]

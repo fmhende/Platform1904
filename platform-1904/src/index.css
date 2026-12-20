@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  overscroll-behavior-x: none;
+}
+
+html {
+  background: #07090f;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  color: #f4f1ea;
+  background: linear-gradient(180deg, #07090f 0%, #0e1322 100%) fixed;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid #e5c158;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: #5c1124;
+  color: #f4f1ea;
+}
+
+/* ---------- Night sky ---------- */
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+.stars::before,
+.stars::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  animation: twinkle 7s ease-in-out infinite;
+}
+.stars::before {
+  background-image:
+    radial-gradient(1px 1px at 8% 12%, #fff, transparent),
+    radial-gradient(1px 1px at 17% 63%, #f4f1ea, transparent),
+    radial-gradient(1.5px 1.5px at 26% 28%, #fff, transparent),
+    radial-gradient(1px 1px at 34% 81%, #f4f1ea, transparent),
+    radial-gradient(1px 1px at 43% 9%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 52% 47%, #e5c158, transparent),
+    radial-gradient(1px 1px at 61% 74%, #fff, transparent),
+    radial-gradient(1px 1px at 69% 21%, #f4f1ea, transparent),
+    radial-gradient(1.5px 1.5px at 78% 56%, #fff, transparent),
+    radial-gradient(1px 1px at 86% 88%, #f4f1ea, transparent),
+    radial-gradient(1px 1px at 93% 34%, #fff, transparent),
+    radial-gradient(1px 1px at 97% 7%, #f4f1ea, transparent);
+}
+.stars::after {
+  animation-duration: 11s;
+  animation-delay: -4s;
+  background-image:
+    radial-gradient(1px 1px at 4% 41%, #fff, transparent),
+    radial-gradient(1px 1px at 13% 90%, #f4f1ea, transparent),
+    radial-gradient(1.5px 1.5px at 22% 6%, #fff, transparent),
+    radial-gradient(1px 1px at 31% 52%, #e5c158, transparent),
+    radial-gradient(1px 1px at 39% 33%, #fff, transparent),
+    radial-gradient(1px 1px at 48% 92%, #f4f1ea, transparent),
+    radial-gradient(1.5px 1.5px at 57% 15%, #fff, transparent),
+    radial-gradient(1px 1px at 66% 60%, #f4f1ea, transparent),
+    radial-gradient(1px 1px at 74% 39%, #fff, transparent),
+    radial-gradient(1px 1px at 82% 11%, #f4f1ea, transparent),
+    radial-gradient(1.5px 1.5px at 90% 70%, #fff, transparent),
+    radial-gradient(1px 1px at 99% 50%, #fff, transparent);
+}
+@keyframes twinkle {
+  0%, 100% { opacity: 0.25; }
+  50% { opacity: 0.95; }
+}
+
+.grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* ---------- Train motion ---------- */
+.spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: spin 0.9s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.smoke {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 0;
+  animation: puff 4.5s ease-out infinite;
+}
+@keyframes puff {
+  0% { opacity: 0.45; transform: translate(0, 0) scale(0.6); }
+  100% { opacity: 0; transform: translate(-90px, -60px) scale(2.4); }
+}
+
+.sleepers {
+  stroke-dasharray: 3 14;
+  animation: ride 0.9s linear infinite;
+}
+@keyframes ride { to { stroke-dashoffset: 17; } }
+
+/* ---------- Lists ---------- */
+.thin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(212, 175, 55, 0.35) transparent;
+}
+.thin-scroll::-webkit-scrollbar { width: 6px; }
+.thin-scroll::-webkit-scrollbar-thumb { background: rgba(212, 175, 55, 0.35); border-radius: 999px; }
+
+.fade-bottom {
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 32px), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 32px), transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stars::before, .stars::after, .spin, .smoke, .sleepers { animation: none; }
+  .smoke { opacity: 0.15; }
+}
+
+/* 100vh fallback, then dynamic viewport height so iOS toolbars don't clip the track */
+.h-track { height: 100vh; height: 100dvh; }
+.swipe { scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.swipe::-webkit-scrollbar { display: none; }
